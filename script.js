@@ -62,8 +62,12 @@
         ".oe-pub-row h3",
         ".oe-pub-row p",
         ".oe-sec-title",
+        ".oe-sec-lede",
         ".oe-film-title",
         ".oe-svc-tit",
+        ".oe-hero-statement",
+        ".oe-p-bio p",
+        ".oe-ph figcaption"
       ];
       const els = document.querySelectorAll(selectors.join(","));
       let found = null;
@@ -122,7 +126,7 @@
     feedItems.forEach(function (el) { feedObs.observe(el); });
 
     const revealTargets = document.querySelectorAll(
-      ".oe-sec-head, .oe-pcard, .oe-award, .oe-ph, .oe-pub-row, .oe-film, .oe-svc, .oe-p-portrait, .oe-p-bio, .oe-foot-col, .oe-contact-form"
+      ".oe-sec-head, .oe-hero-head, .oe-pcard, .oe-award, .oe-ph, .oe-pub-row, .oe-film, .oe-svc, .oe-p-portrait, .oe-p-bio, .oe-foot-col, .oe-contact-form"
     );
     revealTargets.forEach(function (el) { el.classList.add("reveal"); });
     const revObs = new IntersectionObserver(
@@ -152,6 +156,10 @@
       const phone = (data.get("phone") || "").toString().trim();
       const msg = (data.get("message") || "").toString().trim();
       if (!name || !email || !msg) return;
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        alert("Please enter a valid email address.");
+        return;
+      }
       const wa = encodeURIComponent(
         "*New Project Enquiry*\n\n" +
         "Name: " + name + "\n" +
