@@ -146,6 +146,12 @@
     revealTargets.forEach(function (el) { revObs.observe(el); });
   }
 
+  window.addEventListener("error", function (e) {
+    if (e.target.tagName === "IMG") {
+      e.target.style.display = "none";
+    }
+  }, true);
+
   const contactForm = document.getElementById("contactForm");
   if (contactForm) {
     contactForm.addEventListener("submit", function (e) {

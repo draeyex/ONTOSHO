@@ -67,10 +67,11 @@ input, textarea { font-family: inherit; font-size: inherit; color: inherit; }
   letter-spacing: 0.01em;
 }
 .oe-logo-img {
-  width: 32px;
-  height: 32px;
-  margin-right: 8px;
+  width: 21px;
+  height: 31px;
+  margin-right: 12px;
   flex-shrink: 0;
+  display: block;
 }
 .oe-logo-text {
   font-family: var(--f-serif);
@@ -78,6 +79,7 @@ input, textarea { font-family: inherit; font-size: inherit; color: inherit; }
   font-size: 22px;
   letter-spacing: 0.01em;
   color: var(--c-text);
+  line-height: 1;
 }
 .oe-head-btn {
   font-family: var(--f-serif);
@@ -781,10 +783,11 @@ textarea:focus-visible {
   color: var(--c-text);
 }
 .oe-foot-logo-img {
-  width: 24px;
-  height: 24px;
-  margin-right: 8px;
+  width: 18px;
+  height: 27px;
+  margin-right: 10px;
   flex-shrink: 0;
+  display: block;
 }
 .oe-copyr {
   font-family: var(--f-mono);
@@ -840,7 +843,7 @@ textarea:focus-visible {
     gap: 14px;
   }
   .oe-logo { font-size: 19px; }
-  .oe-logo-img { width: 28px; height: 28px; }
+  .oe-logo-img { width: 19px; height: 28px; }
   .oe-head-btn { font-size: 15px; }
 
   .oe-menu { width: 85vw; }
@@ -949,7 +952,7 @@ textarea:focus-visible {
 
 @media (max-width: 480px) {
   .oe-logo { font-size: 17px; }
-  .oe-logo-img { width: 24px; height: 24px; }
+  .oe-logo-img { width: 16px; height: 24px; }
   .oe-head-btn { font-size: 14px; padding: 4px 6px; }
   .oe-header { gap: 6px; padding: 16px; }
   .oe-pgrid { grid-template-columns: 1fr; }
@@ -970,7 +973,7 @@ textarea:focus-visible {
 
 @media (max-width: 480px) {
   .oe-hero { padding: 100px 16px 40px; }
-  .oe-hero-mark { width: 48px; height: 48px; margin-bottom: 16px; }
+  .oe-hero-mark { width: 44px; height: 66px; margin-bottom: 24px; }
   .oe-hero-title { font-size: clamp(48px, 14vw, 80px); }
   .oe-hero-statement { font-size: clamp(20px, 5vw, 26px); }
 }
@@ -1031,9 +1034,9 @@ textarea:focus-visible {
 .oe-hero-link:hover { border-color: transparent; opacity: 1; }
 
 .oe-hero-mark {
-  width: 64px;
-  height: 64px;
-  margin: 0 auto 24px;
+  width: 56px;
+  height: 84px;
+  margin: 0 auto 32px;
   display: block;
 }
 
