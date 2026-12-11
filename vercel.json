@@ -2,7 +2,6 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "echo 'Static site - no build step required'",
   "outputDirectory": ".",
-  "devCommand": "npx serve .",
   "installCommand": "echo 'No install required'",
   "framework": null,
   "headers": [
@@ -25,10 +24,6 @@
         {
           "key": "X-Frame-Options",
           "value": "DENY"
-        },
-        {
-          "key": "X-XSS-Protection",
-          "value": "1; mode=block"
         },
         {
           "key": "Referrer-Policy",

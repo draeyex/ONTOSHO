@@ -809,6 +809,13 @@ textarea:focus-visible {
   transform: translateY(22px);
   transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
 }
+
+/* Failed images: keep the layout slot visible instead of collapsing/hiding. */
+img.img-failed {
+  background: #ece9e2;
+  color: transparent;
+  font-size: 0;
+}
 .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);

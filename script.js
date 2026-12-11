@@ -146,11 +146,16 @@
     revealTargets.forEach(function (el) { revObs.observe(el); });
   }
 
-  window.addEventListener("error", function (e) {
-    if (e.target.tagName === "IMG") {
-      e.target.style.display = "none";
+  // Images that fail to load keep their slot (grey background) instead of
+  // vanishing silently — layout stays intact and the failure is visible.
+  document.querySelectorAll("img").forEach(function (img) {
+    img.addEventListener("error", function () {
+      img.classList.add("img-failed");
+    });
+    if (img.complete && img.naturalWidth === 0) {
+      img.classList.add("img-failed");
     }
-  }, true);
+  });
 
   const contactForm = document.getElementById("contactForm");
   if (contactForm) {
