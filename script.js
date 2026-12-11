@@ -114,6 +114,11 @@
   });
 
   if ("IntersectionObserver" in window) {
+    // Arm the hidden state ONLY now that the observer exists. If JS fails or
+    // the API is missing, .reveal-ready is never set and content stays visible.
+    document.documentElement.classList.add("reveal-ready");
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
     const feedItems = document.querySelectorAll(".oe-feed-item");
     const feedObs = new IntersectionObserver(
       function (entries) {
@@ -133,7 +138,7 @@
       function (entries) {
         entries.forEach(function (entry, idx) {
           if (entry.isIntersecting) {
-            const delay = Math.min(idx % 6, 5) * 70;
+            const delay = reduceMotion ? 0 : Math.min(idx % 6, 5) * 70;
             setTimeout(function () {
               entry.target.classList.add("is-visible");
             }, delay);
@@ -144,6 +149,10 @@
       { threshold: 0.08, rootMargin: "0px 0px -40px 0px" }
     );
     revealTargets.forEach(function (el) { revObs.observe(el); });
+    // Safety net: anything still hidden after 3s becomes visible.
+    setTimeout(function () {
+      revealTargets.forEach(function (el) { el.classList.add("is-visible"); });
+    }, 3000);
   }
 
   // Images that fail to load keep their slot (grey background) instead of

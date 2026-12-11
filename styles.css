@@ -804,7 +804,9 @@ textarea:focus-visible {
 }
 .oe-back:hover { opacity: 0.6; }
 
-.reveal {
+/* Reveal hidden state applies ONLY when JS has armed the observer.
+   Without IntersectionObserver support (or if JS fails), content stays visible. */
+.reveal-ready .reveal {
   opacity: 0;
   transform: translateY(22px);
   transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
@@ -816,9 +818,13 @@ img.img-failed {
   color: transparent;
   font-size: 0;
 }
-.reveal.is-visible {
+.reveal.is-visible,
+.reveal-ready .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal-ready .reveal { opacity: 1; transform: none; }
 }
 
 @media (max-width: 1100px) {
