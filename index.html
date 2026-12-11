@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ONTOSHTO — Architecture Studio</title>
+  <meta name="description" content="ONTOSHTO is an architecture studio based in Dhaka, Bangladesh. We translate the memory, material, climate, and everyday rituals of a place into meaningful, contemporary space." />
+  <meta name="keywords" content="ONTOSHTO, architecture studio, Dhaka, Bangladesh, residential architecture, cultural architecture, institutional architecture, sustainable design" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ontostho.work.gd/" />
+  <meta property="og:title" content="ONTOSHTO — Architecture Studio" />
+  <meta property="og:description" content="ONTOSHTO is an architecture studio based in Dhaka, Bangladesh. We translate the memory, material, climate, and everyday rituals of a place into meaningful, contemporary space." />
+  <meta property="og:image" content="assets/og-cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ONTOSHTO — Architecture Studio" />
+  <meta name="twitter:description" content="ONTOSHTO is an architecture studio based in Dhaka, Bangladesh." />
+  <link rel="canonical" href="https://ontostho.work.gd/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "ONTOSHTO Architecture Studio",
+    "url": "https://ontostho.work.gd",
+    "logo": "https://ontostho.work.gd/assets/ontostho-mark.svg",
+    "sameAs": [
+      "https://instagram.com/ontostho",
+      "https://facebook.com/ontostho"
+    ],
+    "telephone": "+8801752171478",
+    "email": "studio@ontostho.work.gd",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dhaka",
+      "addressCountry": "BD"
+    },
+    "foundingDate": "2016",
+    "description": "ONTOSHTO is an architecture studio based in Dhaka, Bangladesh. We translate the memory, material, climate, and everyday rituals of a place into meaningful, contemporary space."
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=JetBrains+Mono:wght@300;400;500&family=Noto+Sans+Bengali:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="assets/ontostho-mark.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="oe-header">
+    <a href="#top" class="oe-logo">
+      <svg class="oe-logo-img" viewBox="0 0 180 270" aria-hidden="true"><path d="M15 15 L150 105 L28 250" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/><circle cx="160" cy="190" r="24" fill="currentColor"/></svg>
+      <span class="oe-logo-text">ONTOSHTO</span>
+    </a>
+    <button class="oe-head-btn" id="searchBtn">Search</button>
+    <button class="oe-head-btn" id="menuBtn">Menu</button>
+  </header>
+
+  <div class="oe-search" id="searchOverlay">
+    <div class="oe-search-inner">
+      <button class="oe-search-close" id="searchClose" aria-label="Close">&#215;</button>
+      <input type="text" id="searchInput" class="oe-search-input" placeholder="Search projects, awards, publications, services..." />
+    </div>
+  </div>
+
+  <aside class="oe-menu" id="menuPanel">
+    <div class="oe-menu-inner">
+      <div class="oe-menu-sec">
+        <span class="oe-menu-lab">Current</span>
+        <a href="#feed" class="oe-menu-link">Studio News</a>
+      </div>
+      <div class="oe-menu-sec">
+        <span class="oe-menu-lab">Work</span>
+        <a href="#projects" class="oe-menu-link">Projects</a>
+        <a href="#awards" class="oe-menu-link">Awards</a>
+        <a href="#publications" class="oe-menu-link">Publications</a>
+      </div>
+      <div class="oe-menu-sec">
+        <span class="oe-menu-lab">Explore</span>
+        <a href="#photography" class="oe-menu-link">Photography</a>
+        <a href="#films" class="oe-menu-link">Films</a>
+        <a href="#services" class="oe-menu-link">Services</a>
+      </div>
+      <div class="oe-menu-sec">
+        <span class="oe-menu-lab">About</span>
+        <a href="#studio" class="oe-menu-link">About ONTOSHTO</a>
+        <a href="#contact" class="oe-menu-link">Contact</a>
+      </div>
+    </div>
+  </aside>
+  <div class="oe-menu-backdrop" id="menuBackdrop"></div>
+
+  <main id="top">
+    <section class="oe-sec oe-hero" id="hero">
+      <div class="oe-sec-head oe-hero-head">
+        <svg class="oe-hero-mark" viewBox="0 0 180 270" aria-hidden="true"><path d="M15 15 L150 105 L28 250" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/><circle cx="160" cy="190" r="24" fill="currentColor"/></svg>
+        <h1 class="oe-sec-title oe-hero-title">ONTOSHTO</h1>
+        <p class="oe-sec-lede oe-hero-lede">Architecture studio based in Dhaka, Bangladesh.</p>
+        <p class="oe-hero-statement">We look for the <em>essence</em> of a place—its memory, material, climate and everyday rituals—and translate it into meaningful space.</p>
+        <a href="#projects" class="oe-hero-link">View Work ↗</a>
+      </div>
+    </section>
+
+    <section class="oe-feed" id="feed">
+      <article class="oe-feed-item">
+        <div class="oe-feed-media oe-feed-media--left oe-feed-media--wide">
+          <img loading="lazy" src="assets/mosque-front.jpg" alt="Muslim Mosque, 2025" />
+        </div>
+        <div class="oe-float oe-float--right">
+          <img loading="lazy" src="assets/portrait.jpg" alt="ONTOSHTO studio" />
+        </div>
+        <div class="oe-feed-copy oe-feed-copy--under-left">
+          <p class="oe-quote">
+            "As you approach the 'Muslim Mosque', you are slowly enveloped by the
+            quiet rhythm of arched openings and perforated brickwork — the building
+            breathes. Light and air move through the courtyard the way a congregation
+            moves through prayer. The structure doesn't impose; it receives."
+          </p>
+          <p class="oe-attrib">– ONTOSHTO on 'Muslim Mosque', 2025.</p>
+          <p class="oe-copy">
+            Currently shortlisted for the Aga Khan Award for Architecture, the
+            mosque is open for congregational prayers daily, with public tours
+            every Saturday (photo: © ONTOSHTO Studio).
+          </p>
+          <p class="oe-date">6 days ago</p>
+        </div>
+      </article>
+
+      <article class="oe-feed-item">
+        <div class="oe-float oe-float--left">
+          <img loading="lazy" src="assets/award-designai.jpg" alt="Design & AI Revolution award" />
+        </div>
+        <div class="oe-feed-media oe-feed-media--right oe-feed-media--wide">
+          <img loading="lazy" src="assets/bhuiyan-nibash.webp" alt="Bhuiyan Nibash, 2022" />
+        </div>
+        <div class="oe-feed-copy oe-feed-copy--under-right">
+          <p class="oe-copy">
+            The starting point of 'Bhuiyan Nibash' was a series of conversations
+            with the joint family who would inhabit it — sixteen people across
+            three generations, bound together by meals, rituals, and memory.
+            The house was considered not as an object but as part of a complex
+            set of relations and exchanges with its surroundings.
+          </p>
+          <p class="oe-copy">
+            'Bhuiyan Nibash', 2022, is currently featured in the Bengal
+            Architecture Triennial as part of 'Family as Form', honouring
+            houses that re-imagine the extended-family typology, until
+            14 December 2026 (photo: © Asif Salman).
+          </p>
+          <p class="oe-date">a month ago</p>
+        </div>
+      </article>
+
+      <article class="oe-feed-item">
+        <div class="oe-feed-media oe-feed-media--left oe-feed-media--tall">
+          <img loading="lazy" src="assets/eidgah.jpg" alt="Shahi Eid-gah courtyard" />
+        </div>
+        <div class="oe-float oe-float--right-small">
+          <img loading="lazy" src="assets/award-toilets.jpg" alt="Toilets on the Go award" />
+        </div>
+        <div class="oe-feed-copy oe-feed-copy--under-left">
+          <p class="oe-quote">
+            "An eid-gah is a threshold. It is a place the community visits only
+            twice a year, yet its impression must persist across every ordinary
+            day between. So we built memory into the ground itself."
+          </p>
+          <p class="oe-attrib">– ONTOSHTO on 'Shahi Eid-gah', 2023.</p>
+          <p class="oe-copy">
+            Winner of the Institute of Architects Bangladesh Design Excellence
+            Award, 2023. Open to the public year-round.
+          </p>
+          <p class="oe-date">3 months ago</p>
+        </div>
+      </article>
+
+      <article class="oe-feed-item">
+        <div class="oe-float oe-float--left-tall">
+          <img loading="lazy" src="assets/interior.jpg" alt="Interior study" />
+        </div>
+        <div class="oe-feed-media oe-feed-media--right oe-feed-media--wide">
+          <img loading="lazy" src="assets/chakuli.jpg" alt="Chakuli Renovation" />
+        </div>
+        <div class="oe-feed-copy oe-feed-copy--under-right">
+          <p class="oe-copy">
+            Between 2022 and 2024, ONTOSHTO worked alongside a collective of
+            conservation architects and local craftspeople on the restoration of
+            a century-old terracotta temple complex in Chakuli. The ideas,
+            experiments, and material studies developed there continue to shape
+            the studio's approach to restoration today.
+          </p>
+          <p class="oe-copy">
+            More than two years later, the project is on view at the
+            'Conservation Futures' exhibition at the National Museum, Dhaka.
+            Until 10 January 2027.
+          </p>
+          <p class="oe-date">5 months ago</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="oe-sec" id="projects">
+      <div class="oe-sec-head">
+        <span class="oe-sec-lab">Selected Work</span>
+        <h1 class="oe-sec-title">Projects</h1>
+      </div>
+      <div class="oe-pgrid">
+        <article class="oe-pcard">
+          <div class="oe-pimg"><img loading="lazy" src="assets/bhuiyan-nibash.webp" alt="Bhuiyan Nibash" /></div>
+          <div class="oe-pmeta">
+            <h3>Bhuiyan Nibash</h3>
+            <p>Residential · 2022</p>
+          </div>
+        </article>
+        <article class="oe-pcard">
+          <div class="oe-pimg"><img loading="lazy" src="assets/armenian-church.jpg" alt="The Visit" /></div>
+          <div class="oe-pmeta">
+            <h3>The Visit</h3>
+            <p>Cultural · 2024</p>
+          </div>
+        </article>
+        <article class="oe-pcard">
+          <div class="oe-pimg"><img loading="lazy" src="assets/mosque-front.jpg" alt="Muslim Mosque" /></div>
+          <div class="oe-pmeta">
+            <h3>Muslim Mosque</h3>
+            <p>Spiritual · 2025</p>
+          </div>
+        </article>
+        <article class="oe-pcard">
+          <div class="oe-pimg"><img loading="lazy" src="assets/interior.jpg" alt="The Nest" /></div>
+          <div class="oe-pmeta">
+            <h3>The Nest</h3>
+            <p>Interior · 2024</p>
+          </div>
+        </article>
+        <article class="oe-pcard">
+          <div class="oe-pimg"><img loading="lazy" src="assets/chakuli.jpg" alt="Chakuli Renovation" /></div>
+          <div class="oe-pmeta">
+            <h3>Chakuli Renovation</h3>
+            <p>Urban · 2023</p>
+          </div>
+        </article>
+        <article class="oe-pcard">
+          <div class="oe-pimg"><img loading="lazy" src="assets/eidgah.jpg" alt="Shahi Eid-gah" /></div>
+          <div class="oe-pmeta">
+            <h3>Shahi Eid-gah</h3>
+            <p>Religious · 2023</p>
+          </div>
+        </article>
+        <article class="oe-pcard">
+          <div class="oe-pimg"><img loading="lazy" src="assets/betar.jpg" alt="Bangladesh Betar Directors Chamber" /></div>
+          <div class="oe-pmeta">
+            <h3>Bangladesh Betar Chamber</h3>
+            <p>Institutional · 2025</p>
+          </div>
+        </article>
+        <article class="oe-pcard">
+          <div class="oe-pimg"><img loading="lazy" src="assets/cu-auditorium.jpg" alt="Grandbila Prokousholi Interior" /></div>
+          <div class="oe-pmeta">
+            <h3>Grandbila Prokousholi</h3>
+            <p>Urban · 2025</p>
+          </div>
+        </article>
+        <article class="oe-pcard">
+          <div class="oe-pimg"><img loading="lazy" src="assets/mosque-front.jpg" alt="Warm Home" /></div>
+          <div class="oe-pmeta">
+            <h3>Warm Home</h3>
+            <p>Residential · 2024</p>
+          </div>
+        </article>
+        <article class="oe-pcard">
+          <div class="oe-pimg"><img loading="lazy" src="assets/eidgah.jpg" alt="Monolith Courtyard" /></div>
+          <div class="oe-pmeta">
+            <h3>Monolith Courtyard</h3>
+            <p>Spiritual · 2025</p>
+          </div>
+        </article>
+        <article class="oe-pcard">
+          <div class="oe-pimg"><img loading="lazy" src="assets/chakuli.jpg" alt="Syngenta Pod" /></div>
+          <div class="oe-pmeta">
+            <h3>Syngenta Pod</h3>
+            <p>Cultural · 2023</p>
+          </div>
+        </article>
+        <article class="oe-pcard">
+          <div class="oe-pimg"><img loading="lazy" src="assets/interior.jpg" alt="Sage & Saffron" /></div>
+          <div class="oe-pmeta">
+            <h3>Sage & Saffron</h3>
+            <p>Interior · 2025</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="oe-sec" id="awards">
+      <div class="oe-sec-head">
+        <span class="oe-sec-lab">Recognition</span>
+        <h1 class="oe-sec-title">Awards & Achievements</h1>
+      </div>
+      <div class="oe-awards">
+        <article class="oe-award">
+          <div class="oe-award-img">
+            <img loading="lazy" src="assets/award-designai.jpg" alt="Design & AI Revolution — Winner" />
+          </div>
+          <div class="oe-award-copy">
+            <h3>Design & AI Revolution — Winner</h3>
+            <p>Wood & Metal Industries Expo · 2025</p>
+          </div>
+        </article>
+        <article class="oe-award oe-award--alt">
+          <div class="oe-award-copy">
+            <h3>Toilets on the Go — Winner</h3>
+            <p>WaterAid × Blue · 2026</p>
+          </div>
+          <div class="oe-award-img">
+            <img loading="lazy" src="assets/award-toilets.jpg" alt="Toilets on the Go — Winner" />
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="oe-sec" id="photography">
+      <div class="oe-sec-head">
+        <span class="oe-sec-lab">Archive</span>
+        <h1 class="oe-sec-title">Photography</h1>
+        <p class="oe-sec-lede">A parallel practice — documenting spatial qualities of cities, landscapes, and the quiet in-between structures of everyday life.</p>
+      </div>
+      <div class="oe-photos">
+        <figure class="oe-ph oe-ph-a"><img loading="lazy" src="assets/armenian-church.jpg" alt="Armenian Church, Old Dhaka" /><figcaption>Armenian Church · Old Dhaka</figcaption></figure>
+        <figure class="oe-ph oe-ph-b"><img loading="lazy" src="assets/chakuli.jpg" alt="Urban Study, 2023" /><figcaption>Urban Study · 2023</figcaption></figure>
+        <figure class="oe-ph oe-ph-c"><img loading="lazy" src="assets/cu-auditorium.jpg" alt="Auditorium Study, Chattogram" /><figcaption>Auditorium Study · Chattogram</figcaption></figure>
+        <figure class="oe-ph oe-ph-d"><img loading="lazy" src="assets/betar.jpg" alt="Interior Light, 2025" /><figcaption>Interior Light · 2025</figcaption></figure>
+        <figure class="oe-ph oe-ph-e"><img loading="lazy" src="assets/eidgah.jpg" alt="Courtyard, Shahi Eid-gah" /><figcaption>Courtyard · Shahi Eid-gah</figcaption></figure>
+        <figure class="oe-ph oe-ph-f"><img loading="lazy" src="assets/interior.jpg" alt="Domestic Interior, 2024" /><figcaption>Domestic Interior · 2024</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="oe-sec" id="publications">
+      <div class="oe-sec-head">
+        <span class="oe-sec-lab">Publications & Exhibitions</span>
+        <h1 class="oe-sec-title">Writing & Shows</h1>
+      </div>
+      <div class="oe-pubs">
+        <article class="oe-pub-row">
+          <p class="oe-pub-yr">2026</p>
+          <div>
+            <h3>Thresholds: Photographs 2019–2025</h3>
+            <p>Hatje Cantz. Monograph with essay by Iftikhar Dadi.</p>
+          </div>
+        </article>
+        <article class="oe-pub-row">
+          <p class="oe-pub-yr">2026</p>
+          <div>
+            <h3>Bengal Architecture Triennial — Family as Form</h3>
+            <p>Dhaka. Group exhibition, through 14 December 2026.</p>
+          </div>
+        </article>
+        <article class="oe-pub-row">
+          <p class="oe-pub-yr">2025</p>
+          <div>
+            <h3>Delta Architecture: Climate, Craft, Concrete</h3>
+            <p>AA Publications. Edited volume, with contributions.</p>
+          </div>
+        </article>
+        <article class="oe-pub-row">
+          <p class="oe-pub-yr">2024</p>
+          <div>
+            <h3>Conservation Futures</h3>
+            <p>National Museum Dhaka. Group exhibition, through 10 January 2027.</p>
+          </div>
+        </article>
+        <article class="oe-pub-row">
+          <p class="oe-pub-yr">2023</p>
+          <div>
+            <h3>South East Contemporary: 30 Practices</h3>
+            <p>Phaidon. Monograph entry.</p>
+          </div>
+        </article>
+        <article class="oe-pub-row">
+          <p class="oe-pub-yr">2022</p>
+          <div>
+            <h3>The Dhaka Reader: Spatial Essays</h3>
+            <p>University Press Limited. Contributing author.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="oe-sec" id="films">
+      <div class="oe-sec-head">
+        <span class="oe-sec-lab">Motion</span>
+        <h1 class="oe-sec-title">Films & Walkthroughs</h1>
+        <p class="oe-sec-lede">Selected video works.</p>
+      </div>
+      <div class="oe-film-grid">
+        <article class="oe-film">
+          <div class="oe-film-thumb">
+            <img loading="lazy" src="assets/bhuiyan-nibash.webp" alt="Nirman Roshayon episode" />
+            <span class="oe-play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          </div>
+          <div class="oe-film-copy">
+            <p class="oe-film-title bn">গ্রামের বাড়ির মাঝে অদ্ভুত এক প্রশান্তি | Nirman Roshayon | Season 02 | Ep 158 | 15 Aug 2026 | ATN News</p>
+            <p class="oe-film-date">a month ago</p>
+          </div>
+        </article>
+        <article class="oe-film">
+          <div class="oe-film-thumb">
+            <img loading="lazy" src="assets/bhuiyan-nibash.webp" alt="Bhuiyan Bari walkthrough" />
+            <span class="oe-play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          </div>
+          <div class="oe-film-copy">
+            <p class="oe-film-title bn">ভূঁইয়াবাড়ি - Bhuiyan Bari | Chinta Sthapatya</p>
+            <p class="oe-film-desc">A red-brick sanctuary designed for a joint family in Rangpur, featuring a central courtyard and perforated climatic screens.</p>
+            <p class="oe-film-date">3 months ago</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="oe-sec" id="services">
+      <div class="oe-sec-head">
+        <span class="oe-sec-lab">What We Do</span>
+        <h1 class="oe-sec-title">Services</h1>
+        <p class="oe-sec-lede">Comprehensive architectural solutions tailored to bring your vision to life.</p>
+      </div>
+      <div class="oe-svc-grid">
+        <div class="oe-svc">
+          <span class="oe-svc-tit">Residential Architecture</span>
+          <p>Custom homes designed for comfort, efficiency, and beauty.</p>
+        </div>
+        <div class="oe-svc">
+          <span class="oe-svc-tit">Commercial Design</span>
+          <p>Office, retail, and corporate spaces that reflect brand identity.</p>
+        </div>
+        <div class="oe-svc">
+          <span class="oe-svc-tit">Cultural & Institutional</span>
+          <p>Museums, cultural centres, and places of worship.</p>
+        </div>
+        <div class="oe-svc">
+          <span class="oe-svc-tit">Sustainable Design</span>
+          <p>Environmentally responsible green building practices.</p>
+        </div>
+        <div class="oe-svc">
+          <span class="oe-svc-tit">Interior Design</span>
+          <p>Curated interiors with bespoke materials and lighting.</p>
+        </div>
+        <div class="oe-svc">
+          <span class="oe-svc-tit">Urban Planning</span>
+          <p>Masterplanning for communities and mixed-use developments.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="oe-sec" id="studio">
+      <div class="oe-sec-head">
+        <span class="oe-sec-lab">Studio</span>
+        <h1 class="oe-sec-title">About ONTOSHTO</h1>
+      </div>
+      <div class="oe-profile">
+        <div class="oe-p-portrait">
+          <img loading="lazy" src="assets/portrait.jpg" alt="ONTOSHTO studio" />
+        </div>
+        <div class="oe-p-bio">
+          <p>
+            <strong>ONTOSHTO</strong> is an architecture studio based in Dhaka, Bangladesh.
+          </p>
+          <p>
+            We believe architecture begins before the first line is drawn — in the memory
+            of a place, its material, its climate, and the everyday rituals of the people
+            who will inhabit it. Our work translates those qualities into meaningful,
+            contemporary space, distilling Bengali cultural heritage into minimal, built
+            form that is rooted in its context.
+          </p>
+          <p>
+            Since 2016, ONTOSHTO has worked across residential, cultural, institutional,
+            and spiritual projects in Bangladesh, bridging digital precision with
+            hands-on on-site implementation alongside local craftspeople and consultants.
+          </p>
+          <div class="oe-p-facts">
+            <div><span>Studio</span><p>ONTOSHTO</p></div>
+            <div><span>Based</span><p>Dhaka, Bangladesh</p></div>
+            <div><span>Founded</span><p>2016, Dhaka</p></div>
+            <div><span>Registration</span><p>IDEB registered</p></div>
+          </div>
+          <div class="oe-p-socials">
+            <a href="https://instagram.com/ontostho" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+            </a>
+            <a href="https://facebook.com/ontostho" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-1.657 0-3 1.343-3 3v2H9v3h2v8h3v-8h2.5l.5-3H14V9z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="oe-footer" id="contact">
+      <div class="oe-sec oe-foot-inner">
+        <div class="oe-sec-head">
+          <span class="oe-sec-lab">Get In Touch</span>
+          <h1 class="oe-sec-title">Start Your Project</h1>
+        </div>
+        <div class="oe-foot-grid">
+          <div class="oe-foot-col">
+            <span class="oe-foot-lab">Location</span>
+            <p>Dhaka, Bangladesh</p>
+          </div>
+          <div class="oe-foot-col">
+            <span class="oe-foot-lab">Phone</span>
+            <p><a href="tel:+8801752171478">+88 01752-171 478</a></p>
+          </div>
+          <div class="oe-foot-col">
+            <span class="oe-foot-lab">Email</span>
+            <p><a href="mailto:studio@ontostho.work.gd">studio@ontostho.work.gd</a></p>
+          </div>
+          <div class="oe-foot-col">
+            <span class="oe-foot-lab">Website</span>
+            <p><a href="https://ontostho.work.gd" target="_blank" rel="noopener">ontostho.work.gd</a></p>
+          </div>
+        </div>
+        <form class="oe-contact-form" id="contactForm" novalidate>
+          <input type="text" name="name" placeholder="Full Name" required autocomplete="name" />
+          <input type="email" name="email" placeholder="Email" required autocomplete="email" />
+          <input type="tel" name="phone" placeholder="WhatsApp Number" autocomplete="tel" />
+          <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+          <button type="submit" class="oe-submit">Send Message</button>
+        </form>
+      </div>
+      <div class="oe-foot-bar">
+        <a href="#top" class="oe-back">Back to top ↑</a>
+        <span class="oe-foot-logo">
+          <svg class="oe-foot-logo-img" viewBox="0 0 180 270" aria-hidden="true"><path d="M15 15 L150 105 L28 250" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/><circle cx="160" cy="190" r="24" fill="currentColor"/></svg>
+          <span class="oe-logo-text">ONTOSHTO</span>
+        </span>
+        <span class="oe-copyr">© 2026 ONTOSHTO Architecture Studio</span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
